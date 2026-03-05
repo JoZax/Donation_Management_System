@@ -1,6 +1,6 @@
 # 🤝 Donation Management System
 
-📚 About the Project
+## 📚 About the Project
 This project implements a Donation Management System that coordinates the interaction between Admins, Donators, and Beneficiaries. It supports offering and requesting materials or services with eligibility rules and quantity validation. Developed as part of my first-year Object-Oriented Programming course, it focuses on applying core OOP principles such as inheritance, encapsulation, and polymorphism.
 
 ---
